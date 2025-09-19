@@ -1,0 +1,12 @@
+baseURL = "/"
+languageCode = "pt-br"
+title = "Sofia Metes🖤 Latina Cutie"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  version = "1.0.0"
+  description = "Oi, sou a Sofia 🌹, 26 anos, ousada, divertida e adoro explorar novos sabores."
